@@ -1,0 +1,41 @@
+name: voice_test
+description: "Voice Agent Mock Client - Simulate customer calls to test voice AI agents."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Auth
+  supabase_flutter: ^2.8.4
+
+  # HTTP
+  dio: ^5.7.0
+
+  # LiveKit (real-time voice)
+  livekit_client: ^2.4.0
+
+  # Microphone & audio permissions
+  permission_handler: ^11.3.1
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # UI
+  flutter_screenutil: ^5.9.3
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
